@@ -1,0 +1,21 @@
+.foldersPage {
+  display: flex;
+  background-color: #fafafa; /* A light background for the page */
+}
+
+.mainContent {
+  flex-grow: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .foldersPage {
+    flex-direction: column;
+  }
+  .mainContent {
+    padding: 16px;
+  }
+}

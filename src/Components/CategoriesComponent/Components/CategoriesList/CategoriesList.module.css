@@ -1,0 +1,83 @@
+/* Category frame */
+.category-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px 12px;
+  border-radius: 8px;
+  min-width: fit-content;
+  text-decoration: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  /* prevent shrinking when scrolling */
+}
+
+.category-frame img {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 4px;
+  filter: grayscale(100%);
+  /* makes icon gray (#AAAAAA) */
+}
+
+.category-frame span {
+  font-size: 12px;
+  color: #222222;
+  text-align: center;
+  white-space: nowrap;
+}
+/* existing … */
+.category-frame {
+  /* …your rules… */
+  transition: color 0.2s, border-color 0.2s, box-shadow 0.2s,
+    background-color 0.2s;
+}
+
+.category-frame img {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 4px;
+  filter: grayscale(100%) opacity(0.6); /* already present; keep */
+  transition: filter 0.2s;
+}
+
+.category-frame span {
+  font-size: 12px;
+  color: #6c757d; /* neutral text */
+  transition: color 0.2s;
+}
+
+/* 💡 The hover effect */
+.category-frame:hover,
+.category-frame:focus-visible {
+  border-color: var(--brand); /* optional highlight */
+  box-shadow: 0 0 0 0.25rem #fd7e1420; /* optional focus ring */
+  color: var(--brand); /* lets SVGs using currentColor follow */
+}
+
+.category-frame:hover img,
+.category-frame:focus-visible img {
+  filter: grayscale(0%) opacity(1); /* icon becomes full color */
+}
+
+.category-frame:hover span,
+.category-frame:focus-visible span {
+  color: var(--brand);
+}
+
+.icon-mask {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 4px;
+  background-color: #6c757d; /* base grey */
+  -webkit-mask: var(--icon-url) no-repeat center / contain;
+  mask: var(--icon-url) no-repeat center / contain;
+  display: inline-block;
+  transition: background-color 0.2s;
+}
+.category-frame:hover .icon-mask,
+.category-frame:focus-visible .icon-mask {
+  background-color: var(--brand); /* icon turns orange */
+}

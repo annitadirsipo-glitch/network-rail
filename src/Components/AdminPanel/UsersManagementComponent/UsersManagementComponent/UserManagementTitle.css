@@ -1,0 +1,53 @@
+/* Base styles */
+
+.usermgtbreadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #6c757d;
+}
+
+.usermgtbreadcrumb a {
+  text-decoration: none !important;
+  color: #6c757d !important;
+}
+
+.usermgtbreadcrumb img {
+  width: 16px;
+  height: 16px;
+}
+
+.usermgtbreadcrumb span {
+  color: #0067b8;
+}
+
+.usermgtcontent {
+  padding: 16px 24px;
+  width: 80%;
+}
+
+.usermgtusermgtPaga-title h3 {
+  color: #004d71;
+  font-size: 24px;
+  margin: 16px 0;
+}
+.usermgtsubtitle {
+  color: #6c757d;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .usermgtcontent {
+    width: 80%;
+    padding: 16px;
+  }
+
+  .usermgttitle-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

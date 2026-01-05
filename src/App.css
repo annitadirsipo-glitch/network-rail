@@ -1,0 +1,33 @@
+.App {
+  /* display: flex;
+    min-height: 100%;
+    flex-direction: column; */
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  /* allow the scroll area to actually shrink inside a flex column */
+  .table-area {
+    min-height: 0;
+  }
+
+  /* optional: keep columns neat while shrinking */
+  .table {
+    table-layout: fixed;
+  }
+  .table th,
+  .table td {
+    white-space: nowrap; /* prevent ugly wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* if you want the sidebar to collapse at small widths */
+  @media (max-width: 1024px) {
+    aside[style] {
+      width: 72px !important;
+    } /* or hide it entirely */
+  }
+}

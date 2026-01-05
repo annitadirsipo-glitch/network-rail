@@ -1,0 +1,229 @@
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.scvTable .categoriesTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  min-width: 900px;
+}
+
+.scvTable .categoriesTable th {
+  background-color: #f7f9fa;
+  color: #004d71;
+}
+
+.categoriesTable th,
+.categoriesTable td {
+  height: 56px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 12px;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-align: left;
+}
+
+/* Column widths */
+.categoriesTable th:first-child,
+.categoriesTable td:first-child {
+  /* Icon column */
+  width: 50px;
+  /* width: 60%; */
+  text-align: center;
+}
+
+.categoriesTable th:first-child,
+.categoriesTable td:first-child,
+.categoriesTable th:nth-child(6),
+.categoriesTable td:nth-child(6),
+.categoriesTable th:nth-child(7),
+.categoriesTable td:nth-child(7) {
+  text-align: left;
+}
+
+.categoriesTable th:nth-child(2),
+.categoriesTable td:nth-child(2) {
+  /* Category title column */
+  width: auto;
+  /* Takes remaining space */
+  white-space: normal;
+}
+
+.categoriesTable th:nth-child(3),
+.categoriesTable td:nth-child(3) {
+  /* Items column */
+  width: 90px;
+  text-align: center;
+}
+
+.categoriesTable th:nth-child(4),
+.categoriesTable td:nth-child(4) {
+  /* Status column */
+  width: 110px;
+  text-align: center;
+}
+
+.categoriesTable th:nth-child(5),
+.categoriesTable td:nth-child(5) {
+  /* Subscribe icon */
+  width: 80px;
+  text-align: center;
+}
+
+.categoriesTable th:nth-child(6),
+.categoriesTable td:nth-child(6) {
+  /* Favorite icon */
+  width: 80px;
+  text-align: center;
+}
+
+.categoryLink {
+  color: #222;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.scvTable .restrictedCell {
+  text-align: left;
+}
+
+.scvTable .iconBtn {
+  text-align: center;
+  cursor: pointer;
+}
+
+.scvTable .iconBtn img {
+  transition: transform 0.2s ease;
+}
+
+.scvTable .iconBtn:hover img {
+  transform: scale(1.1);
+}
+
+.scvTable .paginationContainer {
+  margin: 24px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tableActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.filterBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #004d71a6;
+  background: white;
+  color: #004d71;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filterBtn:hover {
+  background: #004d71;
+  color: #fff;
+}
+
+.filterBtn img {
+  width: 18px;
+  height: 18px;
+}
+
+.scvTable .resultsControl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #797979;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.scvTable .resultsSelect {
+  border: 1px solid #004d71a6;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+  color: #004d71;
+  background-color: #fff;
+  cursor: pointer;
+  outline: none;
+}
+
+.resultsSelect:hover {
+  border-color: #004d71;
+}
+
+.paginationControls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scvTable .pageBtn,
+.scvTable .pageNumber {
+  border: 1px solid #004d71a6;
+  background-color: white;
+  color: #004d71a6;
+  font-size: 14px;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pageNumberActive,
+.pageBtn:hover,
+.pageNumber:hover {
+  background: #004d71;
+  color: #fff;
+  border-color: #004d71;
+}
+
+.scvTable .pageBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pageBtn img {
+  transition: filter 0.2s;
+}
+
+.pageBtn:hover img,
+.pageNumber:hover img {
+  /* turns a gray/black icon white */
+  filter: brightness(0) invert(1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .scvTable .categoriesTable {
+    min-width: 100%;
+  }
+
+  .scvTable .categoriesTable th,
+  .scvTable .categoriesTable td {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .scvTable .paginationContainer {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 16px;
+  }
+}

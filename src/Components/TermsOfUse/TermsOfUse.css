@@ -1,0 +1,95 @@
+.terms-page {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #4a4a4a;
+}
+
+.terms-page .titleandbreadcrumb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 48px;
+}
+
+.terms-page .breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 16px;
+}
+
+.terms-page .breadcrumb a:hover {
+  text-decoration: none;
+  color: #0067b8;
+}
+
+.terms-page .breadcrumb img {
+  width: 16px;
+  height: 16px;
+}
+
+.terms-page .breadcrumb span {
+  color: #0067b8;
+}
+
+.terms-page .page-title {
+  font-size: 20px;
+  color: #003865;
+  margin-bottom: 16px;
+}
+
+.terms-page .terms-container {
+  width: 66%;
+  margin: 0 auto;
+}
+
+.terms-page .terms-banner {
+  background-color: #fde3c1;
+  padding: 40px 60px;
+  clip-path: polygon(0 0, 100% 0%, 100% 100%, 0 71%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.terms-page .banner-content h2 {
+  font-size: 24px;
+  color: #003865;
+  margin: 0 0 8px 0;
+}
+
+.terms-page .banner-content p {
+  font-size: 14px;
+  color: #5f5f5f;
+  margin: 0;
+}
+
+.terms-page .terms-content {
+  max-width: 960px;
+  margin: 24px;
+}
+
+.terms-page .terms-content h3,
+.terms-page .terms-content .notice-content h3 {
+  font-size: 18px;
+  color: #003865;
+  margin-bottom: 16px;
+}
+
+.terms-page .terms-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.terms-page .terms-content a {
+  color: #005fa3;
+  text-decoration: none;
+}
+
+.terms-page .terms-content a:hover {
+  text-decoration: underline;
+}

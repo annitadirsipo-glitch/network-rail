@@ -1,0 +1,46 @@
+.sidebar {
+  width: 220px;
+  padding-top: 60px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 0;
+  color: #4b5563;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+.item:hover {
+  background-color: #e6f0fa;
+  color: #0077cc;
+}
+
+.item:hover img {
+  filter: brightness(0) saturate(100%) invert(35%) sepia(89%)
+    saturate(1876%) hue-rotate(185deg) brightness(96%) contrast(94%);
+}
+
+.active {
+  background: #0077cc;
+  color: #fff;
+}
+
+.active img {
+  filter: brightness(0) invert(1);
+}

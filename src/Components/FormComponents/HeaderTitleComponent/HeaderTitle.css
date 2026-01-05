@@ -1,0 +1,38 @@
+/* Header + line */
+.category-header-line {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 10px;
+  /* margin-top: 20px; */
+}
+
+.category-header-line h3 {
+  color: #004d71;
+  font-size: 18px;
+  /* h3 size */
+  margin: 0;
+}
+
+.category-header-line hr {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid #aaaaaa;
+}
+
+.view-all-text {
+  color: #ff6f00;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 0px 4px;
+  /* border-bottom: 1px solid #ff6f00; */
+  transition: background-color 0.3s;
+}
+
+.view-all-text:hover {
+  background-color: #ff6f00;
+  border-radius: 4px;
+  color: white;
+  padding: 4px;
+  text-decoration: none;
+}

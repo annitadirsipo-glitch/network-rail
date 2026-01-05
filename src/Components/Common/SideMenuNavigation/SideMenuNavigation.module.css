@@ -1,0 +1,75 @@
+/* the row that holds label + icons */
+.text-styling {
+  width: 100%;
+  display: flex;
+  align-items: center; /* or flex-start */
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  text-align: left;
+}
+.text-styling a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.text-styling:hover {
+  background-color: #e6f0fa;
+  color: #0077cc !important;
+}
+
+.nav-item.active {
+  background: #0077cc !important;
+  color: #fff;
+}
+
+.nav-item.active a {
+  color: #fff;
+}
+
+.text-styling img {
+  filter: brightness(0.6) invert(1);
+}
+.text-styling:hover img {
+  filter: brightness(0) saturate(100%) invert(35%) sepia(89%) saturate(1876%)
+    hue-rotate(185deg) brightness(96%) contrast(94%);
+}
+.text-styling.active img {
+  filter: brightness(0) invert(1);
+}
+
+/* ---------- collapsed state ---------- */
+.sidebar.is-collapsed .sidebar-heading span {
+  display: none;
+} /* if you ever show a heading label */
+.sidebar.is-collapsed .text-styling {
+  justify-content: center; /* center the icon */
+  padding: 1rem; /* square-ish button */
+}
+.sidebar.is-collapsed .text-styling a {
+  display: none;
+} /* hide link text */
+.sidebar.is-collapsed .icons-stying + img {
+  display: none;
+} /* hide right arrow */
+
+/* make the list scroll if it gets tall */
+.sidebar .flex-column {
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* keep hover/active behavior in collapsed mode */
+.sidebar.is-collapsed .nav-item.active {
+  background: #0077cc;
+}
+.sidebar.is-collapsed .nav-item.active img {
+  filter: brightness(0) invert(1);
+}
+
+/* push the right arrow to the edge */
+.text-styling .chevron {
+  margin-left: auto;
+}

@@ -1,0 +1,216 @@
+.content {
+  padding: 12px 24px;
+  color: #004d71;
+  width: 100%; /* Changed from 80% to be more flexible inside a container */
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 16px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #6c757d;
+}
+
+.breadcrumb img {
+  width: 16px;
+  height: 16px;
+}
+
+.breadcrumb span {
+  color: #0067b8;
+}
+
+.pageTitle {
+  /* Renamed from Paga-title */
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #f07e26 0%, #fd9c51 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+.btn:hover {
+  background: #ff7d1a;
+}
+
+.searchSection {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.searchInput {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative; /* Added for icon positioning */
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 60%;
+}
+
+.searchForm input {
+  flex: 1;
+  padding: 9.5px 40px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchForm input:focus {
+  outline: none;
+  border-color: #004d71;
+  box-shadow: 0 0 0 2px rgba(0, 77, 113, 0.1);
+}
+
+.iconLeft {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: 12px;
+}
+
+.iconLeft img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.actionBtns {
+  /* Renamed from acion-btns */
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.btnWithIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #004d71;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 16px; /* Adjusted padding */
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.btnWithIcon img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease;
+}
+
+.btnWithIcon:hover {
+  background-color: #005fa3;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btnWithIcon:hover img {
+  transform: scale(1.1);
+}
+
+.btnWithIcon:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.secBtnWithIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid #004d71;
+  color: #004d71;
+  text-decoration: none;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 16px; /* Adjusted padding */
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.secBtnWithIcon img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease;
+}
+
+.secBtnWithIcon:hover {
+  background-color: #e6f0fa; /* Lighter hover for secondary */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.secBtnWithIcon:hover img {
+  transform: scale(1.1);
+}
+
+.secBtnWithIcon:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive behavior */
+@media (max-width: 1200px) {
+  .searchSection {
+    flex-direction: column;
+  }
+  .searchForm {
+    width: 100%;
+  }
+  .actionBtns {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .pageTitle {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .actionBtns {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btnWithIcon,
+  .secBtnWithIcon {
+    justify-content: center;
+  }
+}

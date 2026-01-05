@@ -1,0 +1,30 @@
+.badgeComponent {
+  width: fit-content !important;
+}
+.admin {
+  background-color: rgba(0, 119, 204, 0.2) !important;
+  color: #0077cc;
+  border: 1px solid #0077cc;
+  padding: 3px;
+  padding: 8px;
+}
+.super-admin {
+  background-color: rgba(0, 161, 24, 0.2) !important;
+  color: #00a118;
+  border: 1px solid #00a118;
+  padding: 8px;
+}
+.general-user {
+  background-color: rgba(245, 135, 50, 0.2) !important;
+  color: #f58732;
+  border: 1px solid #f58732;
+  padding: 3px;
+  padding: 8px;
+}
+.standard-user {
+  background-color: rgba(225, 209, 236, 0.2) !important;
+  color: #c8abdd;
+  border: 1px solid #c8abdd;
+  padding: 3px;
+  padding: 8px;
+}

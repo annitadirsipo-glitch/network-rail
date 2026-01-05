@@ -1,0 +1,84 @@
+# Node.js with React
+# Build a Node.js project that uses React.
+# Add steps that analyze code, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/javascript
+trigger:
+- main
+#ignore declaration of variable below, this is how i like to define variables at the top of the file
+variables:
+- name: azureSubscription
+  value: '63e01def-350c-4f9b-bca4-8428dff69364'
+- name: vmImageName
+  value: 'ubuntu-latest'
+
+stages:
+- stage: Build
+  displayName: 'Build stage'
+  jobs:
+  - job: Build
+    displayName: 'Build job'
+    pool:
+      vmImage: '$(vmImageName)'
+    steps:
+    - task: NodeTool@0
+      inputs:
+        versionSpec: '24.x'
+      displayName: 'Install Node.js'
+
+    - script: |
+        npm ci
+        npm run build
+      displayName: 'npm install and build'
+
+    - script: |
+        mkdir -p $(Build.ArtifactStagingDirectory)
+        cp -r build/* $(Build.ArtifactStagingDirectory)/
+      displayName: 'Stage build artifacts'
+
+    - script: |
+        cd $(Build.ArtifactStagingDirectory)
+        zip -r $(Build.ArtifactStagingDirectory)/$(Build.BuildId).zip .
+      displayName: 'Zip build artifacts'
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+        ArtifactName: 'drop'
+        publishLocation: 'Container'
+
+- stage: Deploy
+  displayName: 'Deploy stage'
+  dependsOn: Build
+  condition: succeeded()
+  jobs:
+  - deployment: Deploy
+    displayName: 'Deploy job'
+    environment: '$(environmentName)'
+    pool:
+      vmImage: '$(vmImageName)'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - task: DownloadBuildArtifacts@1
+            inputs:
+              buildType: 'current'
+              downloadType: 'single'
+              artifactName: 'drop'
+              downloadPath: '$(Pipeline.Workspace)'
+          
+          - task: ExtractFiles@1
+            inputs:
+              archiveFilePatterns: '$(Pipeline.Workspace)/drop/$(Build.BuildId).zip'
+              destinationFolder: '$(Pipeline.Workspace)/drop/unzipped'
+              cleanDestinationFolder: true
+          
+          - task: AzureRmWebAppDeployment@4
+            displayName: 'Azure App Service Deploy'
+            inputs:
+              azureSubscription: '$(azureSubscription)'
+              appType: 'webAppLinux'
+              webAppName: '$(webAppName)'
+              package: '$(Pipeline.Workspace)/drop/unzipped'
+              runtimeStack: 'NODE|24-lts'
+              startUpCommand: 'pm2 serve /home/site/wwwroot --no-daemon --spa'

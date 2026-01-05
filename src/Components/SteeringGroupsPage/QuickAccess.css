@@ -1,0 +1,107 @@
+.quick-access-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.quick-access-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #004c97;
+  margin-bottom: 20px;
+}
+
+.quick-access-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.quick-access-tile {
+  color: #fff;
+  border-radius: 10px;
+  padding: 20px 18px;
+  cursor: default;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 120px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quick-access-tile.clickable {
+  cursor: pointer;
+}
+
+.quick-access-tile.clickable:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.quick-access-tile.highlight {
+  animation: qaTilePop 0.9s ease forwards;
+}
+
+.quick-access-tile.highlight::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  opacity: 0;
+  pointer-events: none;
+  animation: qaTileOutline 0.9s ease forwards;
+}
+
+.tile-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.tile-meta {
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 0.95;
+}
+
+.quick-access-empty {
+  background: #ffffff;
+  border: 1px dashed #c6d4ff;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+@keyframes qaTilePop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.2);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes qaTileOutline {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

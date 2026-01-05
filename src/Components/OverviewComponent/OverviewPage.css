@@ -1,0 +1,205 @@
+.overviewheader-line {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.overviewheader-line h3 {
+  color: #004d71;
+  font-size: 18px;
+  /* h3 size */
+  margin: 0;
+}
+
+.overviewheader-line hr {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid #aaaaaa;
+}
+
+:root {
+  --bg-a: #251b2b;
+  --bg-b: #23135d;
+  --bg-c: #0077cc;
+
+  --active: #249cf2;
+  --pending: #ffef3c;
+  --expired: #ff4242;
+
+  --white: #ffffff;
+  --gap: 24px;
+}
+
+.overview-wrapper {
+  /* width: 66%; */
+  /* max-width: var(--container-max); */
+  min-width: 320px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+/* make it fluid on very small screens */
+@media (max-width: 720px) {
+  .overview-wrapper {
+    width: 100%;
+  }
+}
+
+/* Header frame (vertical) */
+.overview-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.overview-header .title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.overview-header .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* Section frame containing left and right components */
+.overview-section {
+  display: flex;
+  gap: var(--gap);
+  align-items: stretch;
+  /* make equal height */
+}
+
+/* Left column grid 2x2, boxes are 180px height and 2 columns on all sizes */
+.left-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 180px;
+  gap: 16px;
+  height: 100%;
+  color: var(--white);
+}
+
+/* Right column component */
+
+.right-card {
+  border-radius: 14px;
+  padding: 20px;
+  background: linear-gradient(
+    0deg,
+    var(--bg-c) 0%,
+    var(--bg-b) 50%,
+    var(--bg-a) 100%
+  );
+  /* display: flex; */
+  flex-direction: column;
+  /* align-items: center; */
+  /* justify-content: center; */
+  /* gap: 18px; */
+  max-height: 375px;
+  color: white;
+  overflow: hidden;
+}
+
+.chart-title {
+  display: block;
+  text-align: left;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.chart-wrap {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* center label inside donut */
+.chart-center {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.chart-center .total {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.chart-center .label {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* legend */
+.legend {
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.legend-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+}
+
+.legend-text {
+  font-size: 13px;
+}
+
+/* make columns stack on small screens (preserve visual order) */
+@media (min-width: 992px) and (max-width: 1023px) {
+  .overview-wrapper {
+    display: flex;
+    /* flex-direction: column; */
+    gap: 1em;
+  }
+}
+
+@media (max-width: 992px) {
+  .overview-section {
+    flex-direction: column;
+  }
+}
+
+/* small tweaks for very small screens */
+@media (max-width: 480px) {
+  .chart-wrap {
+    width: 180px;
+    height: 180px;
+  }
+
+  .left-grid {
+    grid-auto-rows: 150px;
+  }
+}
+
+/* SVG strokes for donut: base style */
+svg.donut {
+  transform: rotate(-90deg);
+}
+
+.donut-circle {
+  fill: none;
+  stroke-width: 18;
+  stroke-linecap: round;
+}

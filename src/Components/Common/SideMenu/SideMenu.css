@@ -1,0 +1,47 @@
+:root {
+  --menu-w: 320px; /* expanded width */
+  --menu-w-collapsed: 72px; /* collapsed width (icon-only) */
+}
+
+/* shell */
+.sidebar {
+  width: var(--menu-w);
+  background: #fff;
+  transition: width 0.2s ease;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  /* full height between header/footer; adjust if you use a fixed navbar height */
+  height: 100%;
+  min-height: 0; /* important for inner scroll areas */
+  min-height: 100vh;
+  padding: 16px 0;
+}
+
+/* collapsed width */
+.sidebar.is-collapsed {
+  width: var(--menu-w-collapsed);
+}
+
+/* header row */
+.sidebar-header {
+  padding: 0.5rem 1rem 0;
+}
+
+.sidebar-heading {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 16px;
+  margin-bottom: 8px;
+  color: #8a8a8a;
+  font-size: 14px;
+  font-weight: 500;
+}
+.text-styling {
+  width: 100%;
+  display: flex;
+  align-items: center; /* or flex-start */
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  text-align: left;
+}

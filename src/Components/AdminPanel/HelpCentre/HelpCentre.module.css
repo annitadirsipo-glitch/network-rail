@@ -1,0 +1,158 @@
+.help-centre-banner {
+  position: relative;
+  height: 230px;
+  background-image: url("../../../assets/images/Helpcenter-img.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px 16px;
+  overflow: hidden;
+  margin-bottom: 2em;
+}
+
+.help-centre-text {
+  height: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px 32px;
+  display: flex;
+  align-items: flex-end;
+  font-size: 35px;
+  font-weight: 700;
+  color: #fff;
+}
+.help-centre-content-wrapper {
+  display: flex;
+  gap: 1em;
+}
+.help-centre-left-content {
+  width: 45%;
+}
+.help-centre-right-content {
+  width: 55%;
+}
+
+.left-header {
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: var(--font-title-height);
+}
+.title {
+  font-size: 32px;
+  line-height: 50px;
+  color: #004d71;
+  margin: 8px 0;
+  font-weight: 600;
+}
+/* .span {
+  color: #8a8a8a;
+  font-size: 16px;
+} */
+
+.left-header {
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: var(--font-title-height);
+}
+/* CONTACT FORM RIGHT SIDE */
+.contact-form {
+  width: 100%;
+  /* max-width: 600px; */
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #004d71;
+}
+
+/* Dropdown */
+select {
+  padding: 12px;
+  font-size: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+}
+
+/* Textarea */
+textarea {
+  padding: 12px;
+  height: 120px;
+  font-size: 13px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  resize: none;
+  outline: none;
+}
+
+/* Checkbox row */
+.checkbox-row {
+  display: flex;
+  align-items: normal;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.checkbox-row a {
+  color: #004d71;
+  text-decoration: underline;
+}
+
+/* Send Button */
+.send-btn {
+  width: 200px;
+  align-self: center;
+  padding: 6px 0;
+  background-color: #004d71;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.send-btn:hover {
+  background-color: #003c57;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .send-btn {
+    width: 100%;
+  }
+}
+
+/* Hover effect */
+.link-card:hover {
+  background-color: #003c57;
+}
+
+.link-card svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .help-centre-content-wrapper {
+    flex-direction: column;
+  }
+  .help-centre-left-content {
+    width: 100%;
+  }
+  .help-centre-right-content {
+    width: 100%;
+  }
+}

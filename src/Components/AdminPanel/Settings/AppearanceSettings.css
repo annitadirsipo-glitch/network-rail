@@ -1,0 +1,176 @@
+/* ---------THEME OPTIONS CONTAINER-------------
+--------Holds all theme preview cards in a single row--------- */
+.theme-options {
+  display: flex;
+  gap: 24px;                 /* Spacing between theme cards (as per Figma) */
+  width: 759px;              /* Fixed container width from design */
+  margin-top: 24px;
+}
+
+/* ----------INDIVIDUAL THEME CARD------------
+  ------ Clickable card representing one theme option----------*/
+.theme-card {
+  position: relative;        /* Required for absolute positioned children */
+  width: 237px;              /* Card width from Figma */
+  height: 211px;             /* Card height from Figma */
+  padding: 12px;             /* Inner spacing */
+  border: 1px solid var(--border);
+  border-radius: 12px;       /* Rounded corners */
+  background: #ffffff;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: border 0.2s ease;
+}
+
+/* ---------- MODE HEADER (OVER IMAGE)---------
+   ------ Contains mode label and radio indicator---------*/
+.mode-container {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 213px;              /* Matches image width */
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  z-index: 2;                /* Keeps header above image */
+}
+
+/* -----   MODE LABEL TEXT----- */
+.mode-label {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;          /* Semi-bold text */
+  font-size: 16px;
+  line-height: 1;            /* 100% line height */
+  letter-spacing: 0;
+  color: #1f2937;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+/* CUSTOM RADIO INDICATOR
+  ---- Outer circular ring----*/
+.mode-radio {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #c7c7c7;
+  background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;       /* Centers inner dot vertically */
+  justify-content: center;   /* Centers inner dot horizontally */
+}
+
+/*  ACTIVE RADIO STATE ---- Inner filled circle for selected theme */
+.theme-card.active .mode-radio::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #00CE0E;
+}
+
+/* Change radio border color when active */
+.theme-card.active .mode-radio {
+  border-color: #00CE0E;
+}
+
+/* THEME PREVIEW IMAGE */
+.theme-card img {
+  width: 213px;              /* Image width from Figma */
+  height: 147px;             /* Image height from Figma */
+  margin-top: 28px;          /* Space below header */
+  border-radius: 8px;
+  display: block;
+}
+
+/* ---Unwanted CSS will be removed for next PR */
+
+
+.demo-test{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 90%;
+}
+
+@media (max-width: 1024px) {
+
+  /* Theme list becomes column */
+  .theme-options {
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+  }
+
+  /* Card stretches full width */
+  .theme-card {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Header width auto */
+  .mode-container {
+    width: calc(100% - 24px);
+  }
+
+  /* Image responsive */
+  .theme-card img {
+    width: 100%;
+    height: auto;
+    margin-top: 32px;
+  }
+
+  .demo-test {
+    height: auto;
+  }
+}
+
+@media (max-width: 599px) {
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .section-description {
+    font-size: 13px;
+  }
+
+  .theme-options {
+    gap: 12px;
+  }
+
+  .theme-card {
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .mode-label {
+    font-size: 14px;
+  }
+
+  .mode-radio {
+    width: 18px;
+    height: 18px;
+  }
+
+  .theme-card.active .mode-radio::after {
+    width: 10px;
+    height: 10px;
+  }
+
+  /* Footer buttons stack */
+  .settings-actions {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .settings-actions button {
+    width: 100%;
+  }
+}

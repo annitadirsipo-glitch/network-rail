@@ -1,0 +1,40 @@
+.custom-modal-header {
+  border-bottom: none !important;
+}
+.category-wrapper {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+/* Preferred: target Bootstrap close button (when SVG uses currentColor) */
+:global(.custom-modal .btn-close) {
+  color: rgb(255, 55, 0) !important; /* X color */
+  opacity: 1 !important;
+  background-color: transparent;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover state */
+:global(.custom-modal .btn-close:hover) {
+  background-color: rgba(253, 116, 20, 1) !important;
+  color: red !important;
+  filter: none !important;
+  opacity: 1;
+}
+
+/* If Bootstrap renders an inline <svg> inside the button */
+:global(.custom-modal .btn-close svg) {
+  fill: red !important;
+}
+
+/* Fallback: if Bootstrap uses a background-image (data URI SVG), adjust via filter.
+   Tweak the filter values to match desired color if needed. */
+:global(.custom-modal .btn-close[data-bs-dismiss]:hover) {
+  filter: invert(28%) sepia(46%) saturate(3686%) hue-rotate(161deg)
+    brightness(93%) contrast(90%) !important;
+}

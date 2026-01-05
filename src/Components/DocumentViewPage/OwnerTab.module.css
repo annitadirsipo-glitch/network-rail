@@ -1,0 +1,90 @@
+.standardOwner {
+  background-color: var(--card-fill, #f5f5f5);
+  border-radius: 12px;
+  padding: 18px;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  color: #4B5563;
+}
+
+.section {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.widgetTitle {
+  color: #004D71;
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.widgetTitle h5 {
+  margin: 0;
+}
+
+.ownerCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #ffffff;
+  border: 1px solid #D9D9D9;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.ownerAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.ownerInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.ownerName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.ownerRole {
+  font-size: 12px;
+  color: #797979;
+  margin: 0;
+}
+
+.divider {
+  margin: 0 4px;
+}
+
+.ownerCard:focus-within {
+  outline: 2px solid #004D71;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .standardOwner {
+    padding: 12px;
+  }
+
+  .ownerAvatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .ownerName {
+    font-size: 13px;
+  }
+
+  .ownerRole {
+    font-size: 11px;
+  }
+}

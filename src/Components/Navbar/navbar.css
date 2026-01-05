@@ -1,0 +1,253 @@
+:root {
+  --brand: #fd7e14;
+}
+ 
+.navbar-wrapper {
+  border-bottom: 2px solid lightgrey;
+  margin-bottom: 20px;
+}
+.container-wrapper {
+  padding: 0 10em;
+}
+ 
+.signup-button {
+  background-color: #004d6f;
+  border-color: unset;
+}
+ 
+.font-bold {
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.65);
+  text-decoration: none;
+  padding: 1em;
+  font-size: 14px;
+}
+ 
+@media (max-width: 992px) {
+  .container-wrapper {
+    padding: 0 2em;
+  }
+}
+ 
+@media (max-width: 440px) {
+  .container-wrapper {
+    padding: 0;
+  }
+}
+ 
+/* Burger menu */
+.burger-menu {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+ 
+.burger-menu img {
+  width: 28px;
+  height: 28px;
+}
+ 
+/* Logo */
+.logo img {
+  width: 140px;
+  height: auto;
+}
+ 
+/* Pages */
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 58px;
+}
+ 
+.page-name {
+  font-size: 18px;
+  color: #797979;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+ 
+.page-name:hover {
+  color: #004d71;
+}
+ 
+/* Notification and User Info */
+.notification-and {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+ 
+.notification-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+ 
+.notification {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  border: 2px solid #aaaaaa;
+}
+ 
+.notification .icon {
+  width: 24px;
+  height: 24px;
+}
+ 
+/* User Info Button */
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 215px;
+  /* padding: 8px 6px; */
+  border-radius: 12px;
+  border: 1px solid #0000001a;
+  background: none;
+  cursor: pointer;
+}
+ 
+.user-info .ellipse {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+ 
+.user-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+ 
+.user-name {
+  color: #000000;
+  font-size: 16px;
+}
+ 
+.user-role {
+  color: #797979;
+  font-size: 16px;
+}
+ 
+.user-info .icon {
+  width: 24px;
+  height: 24px;
+}
+ 
+/* --- Responsive Design --- */
+ 
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .pages {
+    display: none;
+  }
+ 
+  .burger-menu {
+    display: block;
+  }
+}
+ 
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  /* .user-info {
+    display: none;
+  } */
+ 
+  .nav-bar-light-mood {
+    padding: 12px 24px;
+  }
+ 
+  .notification-and {
+    gap: 12px;
+  }
+ 
+  .notification-button {
+    width: 44px;
+    height: 44px;
+  }
+ 
+  .notification {
+    width: 36px;
+    height: 36px;
+  }
+}
+ 
+/* base look for the header links */
+.navbar-wrapper a.font-bold {
+  color: #495057; /* normal state */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+ 
+/* hover / keyboard focus -> orange + underline */
+.navbar-wrapper a.font-bold:hover,
+.navbar-wrapper a.font-bold:focus-visible {
+  color: var(--brand);
+  text-decoration: underline;
+  text-decoration-thickness: 2px; /* nicer underline */
+  text-underline-offset: 2px;
+  text-decoration-color: var(--brand);
+}
+ 
+.navbar-menu-dropdown #basic-nav-dropdown::after {
+  display: none !important;
+}
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  display: none;
+  flex-direction: column;
+  padding: 8px 0;
+  z-index: 999;
+}
+ 
+/* Show menu when active */
+.profile-dropdown.active .dropdown-menu {
+  display: flex;
+}
+ 
+/* Dropdown Items */
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* padding: 10px 16px; */
+  text-decoration: none;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  cursor: pointer;
+}
+ 
+.dropdown-item:hover {
+  background-color: #f7f9fb;
+}
+ 
+hr {
+  margin: 6px 0;
+  border: 0;
+  border-top: 1px solid #eaeaea;
+}

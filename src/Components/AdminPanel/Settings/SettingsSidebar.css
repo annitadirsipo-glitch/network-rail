@@ -1,0 +1,126 @@
+/* Sidebar container */
+.settings-sidebar {
+  width: 318px;                 /* Fixed sidebar width */
+  background: #ffffff;          /* White background */
+  border-right: 3px solid #e5e7eb; /* Divider between sidebar and content */
+  display: flex;
+  flex-direction: column;       /* Stack items vertically */
+  margin-top: 10px;
+  padding: 0;                   /* Remove default padding */
+}
+
+/* Sidebar header title */
+.settings-title {
+  color: var(--navy);           /* Primary navy color */
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  margin-top: 10px;
+  margin-left: 8px;
+}
+
+/* Sidebar subtitle text */
+.settings-subtitle {
+  color: var(--gray);           /* Muted gray text */
+  font-size: 14px;
+  margin-bottom: 16px;
+  margin-left: 10px;
+}
+
+/* Navigation container */
+.settings-nav {
+  display: flex;
+  flex-direction: column;       /* Vertical navigation list */
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Individual navigation item */
+.nav-item {
+  padding: 12px 8px;            /* Clickable area */
+  text-decoration: none;        /* Remove underline */
+  color: #374151;               /* Default text color */
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Hover state for navigation item */
+.nav-item:hover {
+  background: #f3f4f6;          /* Light gray hover background */
+}
+
+/* Active (selected) navigation item */
+.nav-item.active {
+  background-color: #0098bd;    /* Highlight active item */
+  color: #ffffff;               /* White text for contrast */
+}
+@media (max-width: 1024px) {
+  .settings-page {
+    flex-direction: column;
+  }
+
+  .settings-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px 16px;
+  }
+
+  .settings-title {
+    font-size: 24px;
+    margin-left: 0;
+  }
+
+  .settings-subtitle {
+    margin-left: 0;
+    margin-bottom: 12px;
+  }
+
+  .settings-nav {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .nav-item {
+    padding: 8px 16px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .nav-item.active {
+    background-color: #0098bd;
+    color: #ffffff;
+  }
+}
+@media (max-width: 599px) {
+  .settings-sidebar {
+    padding: 12px;
+  }
+
+  .settings-title {
+    font-size: 20px;
+  }
+
+  .settings-subtitle {
+    font-size: 12px;
+  }
+
+  .settings-nav {
+    gap: 8px;
+    overflow-x: auto;
+  }
+
+  .nav-item {
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: #f3f4f6;
+  }
+
+  .nav-item.active {
+    background-color: #0098bd;
+    color: #ffffff;
+  }
+}
+
+

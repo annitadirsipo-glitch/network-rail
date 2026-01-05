@@ -1,0 +1,48 @@
+.searchbar-container {
+  width: 100%;
+  margin: 10px 0 25px;
+}
+
+.searchbar-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchbar-form input {
+  width: 100%;
+  padding: 12px 45px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.searchbar-form input:focus {
+  outline: none;
+  border-color: #0078a3;
+  box-shadow: 0 0 0 3px rgba(0, 120, 163, 0.15);
+}
+
+.icon-left,
+.icon-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.65;
+  cursor: pointer;
+}
+
+.icon-left {
+  left: 14px;
+}
+
+.icon-right {
+  right: 14px;
+}
+
+.icon-left img,
+.icon-right img {
+  width: 18px;
+  height: 18px;
+}

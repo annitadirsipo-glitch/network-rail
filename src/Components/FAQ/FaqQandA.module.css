@@ -1,0 +1,88 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.accordionItem {
+  border-bottom: 1px solid #aaaaaa;
+  background: #fff;
+}
+
+.accordionItem:last-child {
+  border-bottom: none;
+}
+
+.accordionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.1s ease;
+}
+
+.accordionHeader:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+  margin: 0 -8px;
+  padding: 12px 8px;
+}
+
+.accordionQuestion {
+  font-size: 16px;
+  color: #202124;
+  font-weight: 400;
+  margin-right: 16px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.accordionArrow {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.accordionArrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid #4b5563;
+  border-bottom: 1.5px solid #4b5563;
+  transform: rotate(45deg);
+  margin-left: -2px;
+}
+
+.accordionItem[data-expanded="true"] .accordionArrow::before {
+  transform: rotate(-135deg);
+  margin-left: 0;
+  margin-top: -2px;
+}
+
+.accordionContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding: 0;
+}
+
+.accordionItem[data-expanded="true"] .accordionContent {
+  max-height: 800px;
+  padding: 0 0 16px 0;
+}
+
+.accordionAnswer {
+  font-size: 14px;
+  color: #4d5156;
+  line-height: 1.58;
+  margin-bottom: 12px;
+}

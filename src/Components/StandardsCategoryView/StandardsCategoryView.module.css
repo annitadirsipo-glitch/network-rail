@@ -1,0 +1,12 @@
+.standardsLayout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.standardsContent {
+  flex: 1;
+  padding: 1rem 0;
+}
+
+

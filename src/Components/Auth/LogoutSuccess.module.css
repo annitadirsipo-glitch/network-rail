@@ -1,0 +1,87 @@
+/* Outer shell wrapping page */
+.shell {
+  position: relative;
+  flex: 1 1 auto;
+  /* margin: 0 auto; */
+  min-height: 100vh;
+  border-radius: var(--page-radius);
+  overflow: hidden;
+  padding: 24px;
+  max-width: 2440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("https://logincdn.msftauth.net/shared/5/images/fluent_web_light_2_145a07dcb971527a82b8.svg");
+  background-size: cover; /* Ensures full coverage */
+  background-position: center; /* Keeps centered */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-attachment: fixed; /* Optional: creates full-page effect */
+}
+
+/* Soft overlay */
+.shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(2px);
+  pointer-events: none;
+}
+
+.signout-card {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  padding: 32px 40px 40px;
+  text-align: left;
+}
+
+.logo {
+  margin-bottom: 24px;
+}
+
+.logo img {
+  max-width: 200px;
+  height: auto;
+  display: block;
+}
+
+.heading {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+  color: var(--color-heading);
+  font-weight: 500;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #797979;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .shell {
+    border-radius: 0;
+    padding: 16px;
+  }
+
+  .signout-card {
+    padding: 24px 20px 28px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .logo img {
+    max-width: 160px;
+  }
+}

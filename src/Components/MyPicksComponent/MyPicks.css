@@ -1,0 +1,146 @@
+:root { --brand: #fd7e14; }         /* Corporate orange */
+
+.myPicksside-widget {
+  width: 40%;
+}
+
+.mypicksheader-line {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 24px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mypicksheader-line h3 {
+  color: #004d71;
+  margin: 0;
+}
+
+.mypicksheader-line hr {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid #aaaaaa;
+}
+
+.mypicksview-all-button {
+  color: #ff6f00;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-bottom: 1px solid #ff6f00;
+  transition: background-color 0.3s;
+}
+
+.mypicksview-all-button:hover {
+  background-color: #ff6f00;
+  border-radius: 4px;
+  color: white;
+}
+
+/* --- Standard Item Styling (The box) --- */
+.mypicksstandard-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 8px;
+  background-color: #fff;
+  border: 1px solid #aaaaaa;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  align-items: center;
+}
+
+/*
+.mypicksstandard-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+*/
+
+.mypicksCategory-title {
+  font-size: 16px;
+  color: #222222;
+  font-weight: 300;
+  margin: 0;
+}
+
+/* --- Side Widget Grid (Item Layout) --- */
+.mypickswidget-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.mypickswidget-grid .mypicksstandard-item {
+  /* Each item spans all 4 columns, meaning 1 item per row, 
+       taking the full width of the 4-column widget container. */
+  grid-column: span 4;
+}
+
+/* ---------------------------------------------------- */
+
+/* 2. Medium/iPad Layout (>= 768px) - 8 Columns */
+@media (min-width: 768px) {
+  /* Standards section is 8 columns wide */
+  .mypicksstandards-grid {
+    /* Redefine grid for 8 columns total */
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .mypicksstandard-item {
+    /* Each item is 4 columns wide (2 items per row) */
+    grid-column: span 4;
+  }
+}
+
+/* ---------------------------------------------------- */
+
+/* 3. Large/Desktop Layout (>= 1024px) - 12 Columns */
+@media (min-width: 1024px) {
+  .mypicksstandard-item {
+    /* 4 columns out of 8 is 50% width in the standards-grid container */
+    grid-column: span 4;
+  }
+}
+
+
+/* base pill */
+.mypicksstandard-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #fff;
+  color: #212529;                   /* text (and SVGs using currentColor) */
+  border: 1px solid #aaaaaa;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background-color .2s, color .2s, border-color .2s, box-shadow .2s;
+}
+
+/* if you render an icon span using the mask approach, let it inherit color */
+.mypicksstandard-item .icon-mask { background-color: currentColor; }
+
+/* hover / keyboard focus: fill orange, text white */
+.mypicksstandard-item:hover,
+.mypicksstandard-item:focus-visible {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #fff;                      /* label (and SVGs with currentColor) go white */
+  text-decoration: none;
+  box-shadow: 0 0 0 .2rem #fd7e1426;/* optional focus glow */
+}
+
+/* ensure children inherit the link color */
+.mypicksstandard-item,
+.mypicksstandard-item * { color: inherit; }
+
+/* hover/focus -> white text */
+.mypicksstandard-item:hover,
+.mypicksstandard-item:focus-visible {
+  color: #fff;                 /* text becomes white */
+}

@@ -1,0 +1,131 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Popup box */
+.modalBox {
+    width: 520px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.modalTitle {
+    font-size: 18px;
+    color: #004D71;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Upload area */
+.uploadArea {
+    border: 2px dashed #AAAAAA;
+    border-radius: 12px;
+    padding: 28px 12px;
+    text-align: center;
+    background: #F8FAFB;
+    margin-bottom: 20px;
+}
+
+.uploadText {
+    color: #000000;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.uploadBrowse {
+    font-size: 13px;
+    color: #8A8A8A;
+}
+
+.uploadBrowse span {
+    color: #0070A4;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* Attachment row */
+.attachmentRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #D9D9D9;
+    background: #ffffff;
+    padding: 4px 14px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.attachmentInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fileIcon {
+    background-color: #DDF1FF;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.fileName {
+    font-size: 14px;
+    font-weight: 500;
+    color: #222;
+}
+
+.fileSize {
+    font-size: 12px;
+    color: #8A8A8A;
+}
+
+.attachmentActions button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.attachmentActions img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Buttons */
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btnSecondary {
+    padding: 8px 22px;
+    border: 1px solid #004D71;
+    background: white;
+    color: #004D71;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btnPrimary {
+    padding: 8px 22px;
+    border: none;
+    background: #004D71;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btnPrimary:hover {
+    background: #0070A4;
+}
