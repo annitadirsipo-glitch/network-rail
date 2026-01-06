@@ -81,6 +81,8 @@ export const apiConfig = {
 export const useAuthenticatedApi = () => {
     const { instance, accounts } = useMsal();
 
+    console.log(instance,accounts)
+
     const account = accounts[0];
 
     const callProtectedApi = async (url, options = {}) => {

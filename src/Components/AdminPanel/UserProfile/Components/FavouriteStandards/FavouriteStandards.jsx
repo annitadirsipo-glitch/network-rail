@@ -41,7 +41,7 @@ const FavouriteStandards = ({ userdata, profileCategory }) => {
       <BreadCrumbs breadCrumbsList={breadCrumbsList} />
       <br />
       <section className={style["recently-added-standards"]}>
-        <Container className={style.container}>
+        <div className={style.container}>
           <div className={style["categories-table-container"]}>
             <div className={style["table-header"]}>
               <span className="m-2">
@@ -470,7 +470,7 @@ const FavouriteStandards = ({ userdata, profileCategory }) => {
               </div>
             </div>
           </div>
-        </Container>
+        </div>
       </section>
     </>
   );

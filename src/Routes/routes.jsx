@@ -61,7 +61,7 @@ const NotificationsSettings = lazy(() =>
 //role -> "admin", "internal-user", "external-user"
 function RoutesComponent() {
   return (
-    <Container fluid style={{height:'90vh' }}>
+    <Container fluid style={{ marginBottom: "65px" }}>
       <Suspense fallback={<ProgressSpinnerComponent />}>
         <Routes>
           <Route path="/" element={<LandingPage />} />

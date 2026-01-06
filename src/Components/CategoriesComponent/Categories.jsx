@@ -12,7 +12,7 @@ const CategoriesPage = () => {
 
   return (
     <div className="categories-component">
-      <HeaderTitleComponent title={"Standard Categories"} />
+      <HeaderTitleComponent title={"Steering Groups"} />
  
 
       <div className="categories-group mt-4">

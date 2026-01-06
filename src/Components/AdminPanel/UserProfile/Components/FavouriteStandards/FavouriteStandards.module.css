@@ -300,3 +300,14 @@
   }
 
 }
+
+@media (max-width: 1024px) {
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .categories-table {
+    min-width: 900px;
+  }
+}
+

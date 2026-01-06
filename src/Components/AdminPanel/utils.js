@@ -28,7 +28,7 @@ export const profileMenuList = [
         path: "/profile/favourite-standards",
     },
     {
-        label: "My Topics",
+        label: "Owned Standards",
         icon: "",
         path: "/profile/my-topics",
     },

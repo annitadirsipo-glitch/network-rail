@@ -154,7 +154,6 @@
   justify-content: flex-end;
   gap: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--border);
   margin-top: 20px;
 }
 
@@ -205,12 +204,15 @@
   }
 
 .settings-actions {
-  margin-top: auto;          /* PUSHES TO BOTTOM */
   display: flex;
-  justify-content: flex-end;
   gap: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--border);
+  margin-top: 24px;
+  flex-direction: column;
+}
+
+.settings-actions button{
+  width: 100%;               /* FULL WIDTH BUTTONS ON MOBILE */
 }
 
 }

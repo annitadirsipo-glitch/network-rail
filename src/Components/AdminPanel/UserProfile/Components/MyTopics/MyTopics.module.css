@@ -86,10 +86,10 @@
 
 .categories-table th:nth-child(2),
 .categories-table td:nth-child(2) {
-  /* Category title column */
-  width: auto;
-  /* Takes remaining space */
-  white-space: normal;
+ width: auto;
+  white-space: normal;      /* ✅ allow wrapping */
+  word-break: break-word;   /* ✅ break long words */
+  line-height: 1.4;
 }
 
 .categories-table th:nth-child(3),
@@ -300,4 +300,20 @@
      -webkit-overflow-scrolling: touch;
   }
 
+  .categories-table {
+  width: 100%;
+  min-width: 900px;   /* overflow */
+  border-collapse: collapse;
+}
+
+}
+
+@media (max-width: 1024px) {
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .categories-table {
+    min-width: 900px;
+  }
 }

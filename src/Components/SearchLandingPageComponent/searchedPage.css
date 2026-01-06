@@ -339,7 +339,7 @@ details summary {
 
 .results-section {
   width: 100%;
-  max-width: 660px;
+ 
   /* desktop stays same */
   display: flex;
   flex-direction: column;
@@ -635,15 +635,19 @@ details summary {
   }
 
   .filters {
-    width: 100%;
-    
-
+    width: 100%; 
   }
 
   .filter-group {
     padding: 16px;
   }
+   .filter-group {
+    display: none;
+  }
 
+  .filter-group.open {
+    display: block;
+  }
 
 
   .pagination-container {
@@ -683,4 +687,16 @@ details summary {
     gap: 5px;
   }
 
+}
+
+/* Mobile + Tablet filter toggle */
+
+
+/* Arrow rotation */
+.arrowtoggle {
+  transition: transform 0.2s ease;
+}
+
+.arrowtoggle.open {
+  transform: rotate(180deg);
 }
